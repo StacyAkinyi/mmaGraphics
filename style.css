@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #111; /* Dark background for better contrast */
+    overflow: hidden; /* Prevents scrollbars from appearing */
+}
+
+canvas {
+    display: block;
+}
